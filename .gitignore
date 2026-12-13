@@ -1,0 +1,35 @@
+# Rust / Cargo build artifacts
+/target/
+
+# Rustfmt backup files
+**/*.rs.bk
+
+# Windows MSVC debug symbols (if generated outside target/)
+*.pdb
+
+# Note: Cargo.lock is intentionally NOT ignored because this is a binary crate.
+
+# AI tools / local settings
+.claude/
+
+# IDE & Editors
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Logs
+*.log

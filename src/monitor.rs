@@ -9,6 +9,8 @@ pub struct Monitor {
     pub index: usize,
     /// Win32 device name, e.g. `\\.\DISPLAY1` (used to obtain a per-monitor DC for gamma).
     pub device: String,
+    /// Kept for display identification; not currently read by the UI.
+    #[allow(dead_code)]
     pub is_primary: bool,
     pub width: i32,
     pub height: i32,
